@@ -1,0 +1,7 @@
+
+> next-mini-tasks@0.1.0 analyze
+> next experimental-analyze
+
+  Analyzing a production build...
+✓ Analyze completed in 7.2s.
+  Bundle analyzer available at http://localhost:4000
